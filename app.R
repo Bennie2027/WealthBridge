@@ -6,6 +6,9 @@
 library(shiny)
 library(bslib)
 library(tidyverse)
+library(plotly)
+library(scales)
+library(DT)
 
 
 # Define UI
