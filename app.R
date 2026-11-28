@@ -2,13 +2,10 @@
 # Benedette Ebbi
 # 11/28/2026
 
-install.packages("DT")
+
 library(shiny)
-library(bslib)
 library(tidyverse)
-library(plotly)
-library(scales)
-library(DT)
+
 
 # Define UI
 ui <- page_sidebar(
